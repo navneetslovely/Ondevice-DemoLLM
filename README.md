@@ -647,10 +647,3 @@ MIT License
 ```
 
 ---
-
-
-Example:
-
-```text
-Created for Android LLM Integration Workshop
-```
