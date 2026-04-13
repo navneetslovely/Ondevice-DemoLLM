@@ -635,15 +635,3 @@ If you want to evolve this beyond a classroom project, consider:
 - Ollama Linux install: https://docs.ollama.com/linux
 
 ---
-
-## License
-
-Add your project license here.
-
-Example:
-
-```text
-MIT License
-```
-
----
