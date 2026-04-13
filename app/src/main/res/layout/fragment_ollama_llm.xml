@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+        <!-- Header card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#1F6F5F"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="335dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="🦙 Ollama LLM"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="Run an LLM from a local Ollama server on your computer"
+                android:textColor="#EEEEEE"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Info card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:background="#6FCF97"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="347dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Workshop Mode"
+                android:textColor="#1F6F5F"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="345dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="Real phone: use laptop IP   |   Emulator: use 10.0.2.2"
+                android:textColor="#1F6F5F"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Quick prompts title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="Quick prompts"
+            android:textColor="#1F6F5F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Quick prompt buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_preset_1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#2FA084"
+                android:text="Explain ML"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_preset_2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#2FA084"
+                android:text="Flashcards"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_preset_3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="#2FA084"
+                android:text="Give Hint"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- Prompt input -->
+
+        <!-- Send button -->
+        <EditText
+            android:id="@+id/et_prompt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Type your prompt here..."
+            android:minHeight="120dp"
+            android:padding="14dp"
+            android:textColor="#1F1F1F"
+            android:textColorHint="#7A7A7A" />
+
+        <Button
+            android:id="@+id/btn_send"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginBottom="18dp"
+            android:backgroundTint="#1F6F5F"
+            android:text="Send to Ollama ➤"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <!-- Prompt label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:gravity="center"
+            android:text="Prompt sent"
+            android:textColor="#1F6F5F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Prompt display -->
+        <TextView
+            android:id="@+id/tv_prompt_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="#FFFFFF"
+            android:gravity="center"
+            android:padding="14dp"
+            android:text="Prompt will appear here"
+            android:textColor="#1F6F5F"
+            android:textSize="13sp" />
+
+        <!-- Loading -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone" />
+
+        <!-- Response label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:gravity="center"
+            android:text="Model response"
+            android:textColor="#1F6F5F"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Response display -->
+        <TextView
+            android:id="@+id/tv_response"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="#FFFEFF"
+            android:gravity="center"
+            android:minHeight="180dp"
+            android:padding="14dp"
+            android:text="Response will appear here"
+            android:textColor="#1F6F5F"
+            android:textSize="14sp" />
+
+        <!-- Back button -->
+        <Button
+            android:id="@+id/btn_back"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#6FCF97"
+            android:text="Back to Home"
+            android:textColor="#1F6F5F"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
+

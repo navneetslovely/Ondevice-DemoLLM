@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Header card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:background="#1F6F5F"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="🤖 LLM Demo App"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Explore three ways to run large language models"
+            android:textColor="#EEEEEE"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Cloud button -->
+    <Button
+        android:id="@+id/btn_cloud_llm"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#2FA084"
+        android:text="☁️  Cloud LLM  —  Gemini 2.0 Flash"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- On-device button -->
+    <Button
+        android:id="@+id/btn_on_device_llm"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#1F6F5F"
+        android:text="📱  On-Device LLM  —  Gemma 3"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Ollama button -->
+    <Button
+        android:id="@+id/btn_ollama_llm"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#6FCF97"
+        android:text="🦙  Ollama LLM  —  Local Server"
+        android:textColor="#F5FFFF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Info card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="102dp"
+        android:layout_marginTop="24dp"
+        android:background="#FFFFFF"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Workshop comparison"
+            android:textColor="#1F6F5F"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Cloud = internet API • On-device = fully offline • \n Ollama = local model on your laptop"
+            android:textColor="#1F6F5F"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>
